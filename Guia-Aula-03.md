@@ -28,7 +28,7 @@
 
 **Observe que algumas referências incluem as páginas que devem ser lidas.**
 
-1. B. Mealy, F. Tappero. Free Range VHDL. **Free Range Factory**. Pág. 1 a 4 e pág. 11 a 16. 2012.
+1. B. Mealy, F. Tappero. **Free Range VHDL**. Free Range Factory. Pág. 1 a 4 e pág. 11 a 16. 2012.
 The electronic version of this book can be downloaded free of charge from: http://www.freerangefactory.org  
 
 1. Frank Vahid. **Sistemas Digitais**: Projeto, Otimizações e HDLs. Pág. 463 a 467. Bookman. 2008.Disponível no Google Books em: https://books.google.com.br/books?id=8xT9sD0kpfUC&lpg=PR2&dq=Frank%20vahid&hl=pt-BR&pg=PR3#v=onepage&q=Frank%20vahid&f=false 
