@@ -28,21 +28,11 @@
 * Se o modelo VHDL será sintetizado em um hardware que permite paralelismo, por que precisamos de construções sequenciais? Paralelo não é mais rápido?
 
 
-### Parte das referências a serem estudadas:
+### Referências
 
-* [1] pág. 29 a 48. Pág. 56 a 68.
-
-* [15]
-
-* [16]
-
-### Lista de referências
-
-[1] B. Mealy, F. Tappero. Free Range VHDL. Free Range Factory. 2012.
+B. Mealy, F. Tappero. Free Range VHDL. Free Range Factory. 2012. Pág. 29 a 48 e 56 a 68.
 The electronic version of this book can be downloaded free of charge from: http://www.freerangefactory.org 
 
-[15] Rob Pike. Concurrency Is Not Parallelism. 2012. Disponível em: https://vimeo.com/49718712. Acesso em: 25/08/2018.
+Rob Pike. Concurrency Is Not Parallelism. 2012. Disponível em: https://vimeo.com/49718712. Acesso em: 25/08/2018.
 
-[16] Rob Pike. Concurrency Is Not Parallelism (Slides). 2012. Disponível em: https://talks.golang.org/2012/waza.slide. Acesso em: 25/08/2018.
-
-
+Rob Pike. Concurrency Is Not Parallelism (Slides). 2012. Disponível em: https://talks.golang.org/2012/waza.slide. Acesso em: 25/08/2018.
