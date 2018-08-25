@@ -1,5 +1,3 @@
-![Logo UFMG](https://www.ufmg.br/marca/ass6.jpg)
-
 [Planejamento das Aulas](planejamento)
 
 [Guia Aula 01](Guia-Aula-01)
