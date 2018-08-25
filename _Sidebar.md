@@ -1,4 +1,4 @@
-[Planejamento das Aulas] (planejamento)
+[Planejamento das Aulas](planejamento)
 
 [Guia Aula 01](guia_01)
 
