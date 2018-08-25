@@ -1,3 +1,3 @@
-![Logo UFMG](https://www.ufmg.br/marca/ass6.jpg)
+Universidade Federal de Minas Gerais
 
 Departamento de Engenharia Eletrônica
