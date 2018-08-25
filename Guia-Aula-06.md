@@ -1,3 +1,5 @@
+![Logo UFMG](https://www.ufmg.br/marca/ass6.jpg)
+
 # Laboratório de Sistemas Digitais
 
 ## Guia de aula: 06
