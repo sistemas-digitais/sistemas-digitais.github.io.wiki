@@ -36,6 +36,6 @@
 
 1. Zainalabedin Navabi. **Embedded Core Design with FPGAs**, Volume 1. McGraw-Hill. Pág. 247 a 263. 2006. Disponível no Google Books em: https://books.google.com.br/books?id=5NEmAQAAMAAJ&q=embedded+core+design&dq=embedded+core+design&hl=pt-BR&sa=X&ved=0ahUKEwjM9uXbuY_cAhVJfMAKHfrQCWEQ6AEIKDAA   
 
-1. Frank Vahid. * Sistemas Digitais: Projeto, Otimizações e HDLs. Bookman. Pág. 413 e 414 e pág. 422 a 425. 2008. Disponível no Google Books em: https://books.google.com.br/books?id=8xT9sD0kpfUC&lpg=PR2&dq=Frank%20vahid&hl=pt-BR&pg=PR3#v=onepage&q=Frank%20vahid&f=false 
+1. Frank Vahid. **Sistemas Digitais**: Projeto, Otimizações e HDLs. Bookman. Pág. 413 e 414 e pág. 422 a 425. 2008. Disponível no Google Books em: https://books.google.com.br/books?id=8xT9sD0kpfUC&lpg=PR2&dq=Frank%20vahid&hl=pt-BR&pg=PR3#v=onepage&q=Frank%20vahid&f=false 
 
-1. Pedroni, Volnei A. ** Eletrônica Digital Moderna e Vhdl**. Editora Campus. 2010.
+1. Pedroni, Volnei A. **Eletrônica Digital Moderna e Vhdl**. Editora Campus. 2010.
