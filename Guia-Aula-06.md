@@ -38,3 +38,5 @@ The electronic version of this book can be downloaded free of charge from: http:
 1. Rob Pike. **Concurrency Is Not Parallelism**. 2012. Disponível em: https://vimeo.com/49718712. Acesso em: 25/08/2018.
 
 1. Rob Pike. **Concurrency Is Not Parallelism**. Slides. 2012. Disponível em: https://talks.golang.org/2012/waza.slide. Acesso em: 25/08/2018.
+
+1. Sabih H. Gerez. **VHDL for Simulation and Synthesis**. University of Twente. Pág. 9 a 12. 2016 Disponível em: http://wwwhome.ewi.utwente.nl/~gerezsh/sendfile/sendfile.php/vhdl-sim-syn-soc.pdf?sendfile=vhdl-sim-syn-soc.pdf
