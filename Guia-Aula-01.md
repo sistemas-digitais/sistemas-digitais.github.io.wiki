@@ -33,6 +33,8 @@
 
 ## Referências
 
+Observe que algumas referências incluem as páginas que devem ser lidas.
+
 1. B. Mealy, F. Tappero. Free Range VHDL. Free Range Factory. 2012.
 The electronic version of this book can be downloaded free of charge from: http://www.freerangefactory.org  
 
