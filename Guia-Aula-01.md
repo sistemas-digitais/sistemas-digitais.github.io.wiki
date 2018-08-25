@@ -35,7 +35,7 @@
 
 **Observe que algumas referências incluem as páginas que devem ser lidas.**
 
-1. B. Mealy, F. Tappero. Free Range VHDL. Free Range Factory. 2012.
+1. B. Mealy, F. Tappero. **Free Range VHDL**. Free Range Factory. 2012.
 The electronic version of this book can be downloaded free of charge from: http://www.freerangefactory.org  
 
 1. Pong P. Chu . **Embedded SoPC Design with Nios II Processor and VHDL Examples**. Pág. 21 a 26. John Wiley & Sons. 2011.
@@ -47,4 +47,4 @@ https://books.google.com.br/books?id=bTf8XN5qWXIC&lpg=PR1&dq=nios%20II&hl=pt-BR&
 1. Zainalabedin Navabi. **Embedded Core Design with FPGAs**, Volume 1. Pág. 223 a 234 e 291 a 303. McGraw-Hill. 2006.
 Disponível no Google Books em: https://books.google.com.br/books?id=5NEmAQAAMAAJ&q=embedded+core+design&dq=embedded+core+design&hl=pt-BR&sa=X&ved=0ahUKEwjM9uXbuY_cAhVJfMAKHfrQCWEQ6AEIKDAA   
 
-1. Frank Vahid. Sistemas Digitais: Projeto, Otimizações e HDLs. Pág. 406 a 418. Bookman. 2008.Disponível no Google Books em: https://books.google.com.br/books?id=8xT9sD0kpfUC&lpg=PR2&dq=Frank%20vahid&hl=pt-BR&pg=PR3#v=onepage&q=Frank%20vahid&f=false 
+1. Frank Vahid. **Sistemas Digitais**: Projeto, Otimizações e HDLs. Pág. 406 a 418. Bookman. 2008.Disponível no Google Books em: https://books.google.com.br/books?id=8xT9sD0kpfUC&lpg=PR2&dq=Frank%20vahid&hl=pt-BR&pg=PR3#v=onepage&q=Frank%20vahid&f=false 
