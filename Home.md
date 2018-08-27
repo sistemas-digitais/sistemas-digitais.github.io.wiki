@@ -13,11 +13,11 @@ Capacitar o aluno a projetar, descrever, compilar, verificar e sintetizar em FPG
 
 ## Dinâmica
 
-* As aulas de número 02 a 11 serão conduzidas na forma de um Estudo Dirigido. Na semana anterior a aula, o aluno consultará a guia da aula que conterá os conceitos e objetivos a serem alcançados, bem como as referências onde o aluno deverá estudar. No dia da aula em laboratório, durante os primeiros 20 ou 30 minutos da aula, os alunos tirarão suas dúvidas com o professor sobre o(s) assunto(s) tratados na guia. No tempo restante da aula a técnica de ensino adotada será a Classe Invertida, onde os alunos, em grupo de dois ou três, desenvolverão uma atividade prática avaliativa que contemplará os conceitos e objetivos estudados na guia da semana.
+* As aulas de número 01 a 10 serão conduzidas na forma de um Estudo Dirigido. Na semana anterior a aula, o aluno consultará a guia da aula que conterá os conceitos e objetivos a serem alcançados, bem como as referências onde o aluno deverá estudar. No dia da aula em laboratório, durante os primeiros 20 ou 30 minutos da aula, os alunos tirarão suas dúvidas com o professor sobre o(s) assunto(s) tratados na guia. No tempo restante da aula a técnica de ensino adotada será a Classe Invertida, onde os alunos, em grupo de dois ou três, desenvolverão uma atividade prática avaliativa que contemplará os conceitos e objetivos estudados na guia da semana.
 
-* As aulas de número 12 a 16 serão conduzidas na forma de Aprendizado Baseado em Projetos. Cada guia conterá o que o aluno deverá consultar como referência para estudar e para se preparar para as atividades propostas no dia da aula prática. Em cada aula, os alunos, em grupo de dois ou três, desenvolverão uma atividade prática avaliativa que contemplará o conteúdo estudado previamente na guia da semana.
+* As aulas de número 11 a 15 serão conduzidas na forma de Aprendizado Baseado em Projetos. Cada guia conterá o que o aluno deverá consultar como referência para estudar e para se preparar para as atividades propostas no dia da aula prática. Em cada aula, os alunos, em grupo de dois ou três, desenvolverão uma atividade prática avaliativa que contemplará o conteúdo estudado previamente na guia da semana.
 
-* A aula de número 17 será destinada a uma avaliação individual objetiva no valor total de 20 pontos, contendo 10 questões de múltipla escolha. 
+* A aula de número 16 será destinada a uma avaliação individual objetiva no valor total de 20 pontos, contendo 10 questões de múltipla escolha. 
 
 ## Professores
 
