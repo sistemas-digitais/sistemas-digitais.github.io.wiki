@@ -18,7 +18,7 @@
 ### Espera-se que ao final do Estudo Dirigido o aluno saiba responder às seguintes questões:
 
 * Se você tivesse que explicar para alguém leigo o que é VHDL e para que serve, o que você diria?
-* Qual o princípio fundamental de VHDL que o difere de uma linguagem de programação?
+* Qual o princípio fundamental de VHDL que o difere de uma linguagem de programação de computadores?
 * O que é uma library em VHDL e quais são as libraries fundamentais?
 * O que é um package em VHDL e quais packages estão padronizados?
 * Para que serve uma design unit: entity e quais os recursos de VHDL usados na descrição de uma entity?
